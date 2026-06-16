@@ -1,0 +1,14 @@
+Prueba de la API de reportes:
+
+1. Cuando envío un reporte con POST a /reportes:
+   - El servidor recibe los datos (tipo y descripción)
+   - Crea un nuevo objeto con id automático
+   - Lo agrega a la lista "reportes"
+   - Responde con: { "mensaje": "Reporte registrado", "reporte": {...} }
+
+2. Cuando consulto con GET a /reportes:
+   - El servidor devuelve TODOS los reportes guardados en formato JSON
+   - Si hay 2 reportes, veo un array con 2 objetos
+   - Si reinicio el servidor, la lista vuelve a estar vacía (porque está en memoria)
+
+Esto demuestra que la API funciona para registrar y consultar información de forma estructurada.
